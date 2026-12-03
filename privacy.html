@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HQ Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">HQ</a></p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 4 December 2026</p>
+
+<p>HQ is a private, single-operator tool run by Fiel Violeta. It is used only to publish videos that the operator makes to YouTube channels the operator owns: @spacegoat2024 and Liberty's Footnotes (@LibertysFootnotes). HQ has no public sign-up and no other users.</p>
+
+<h2>YouTube API Services</h2>
+<p>HQ uses YouTube API Services. By using HQ you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's privacy practices are described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What HQ accesses</h2>
+<p>When the operator connects a YouTube channel, HQ asks Google for two permissions:</p>
+<ul>
+<li><code>youtube.upload</code>, to upload the operator's own videos and thumbnails.</li>
+<li><code>youtube.readonly</code>, to read the connected channel's ID and name, check whether an uploaded video has finished processing, and look up a recent upload in the channel's own uploads list if an upload was interrupted.</li>
+</ul>
+<p>HQ does not read comments, subscribers, analytics, watch history, or any other person's data.</p>
+
+<h2>What HQ stores</h2>
+<ul>
+<li><strong>Channel ID and channel name</strong> of each connected channel.</li>
+<li><strong>The OAuth refresh token</strong>, encrypted with AES-256-GCM before it is stored in a private database that only the HQ server can reach.</li>
+<li><strong>Access tokens</strong> are kept only in the server's memory and are never written to disk.</li>
+<li><strong>A publish record per video</strong>: the YouTube video ID, title, description, tags, visibility, and upload status, stored on the operator's own computer.</li>
+</ul>
+<p>Tokens are never sent to the browser. HQ does not sell, share, or transfer any of this data to anyone else, and does not use it for advertising.</p>
+
+<h2>How long data is kept, and how to delete it</h2>
+<p>The channel ID, name, and refresh token are kept until the channel is disconnected. Pressing Disconnect in HQ revokes the token with Google and deletes the stored row. Access can also be removed at any time from <a href="https://myaccount.google.com/permissions">Google security settings</a>. If access is removed there instead, HQ can no longer use the stored token, and the operator deletes the stored row by pressing Disconnect. Publish records about the operator's own videos are deleted when the operator removes them.</p>
+
+<h2>Cookies</h2>
+<p>HQ sets one short-lived, HttpOnly cookie during Google sign-in to protect the sign-in from forgery. It does not use tracking or advertising cookies.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:fielvioleta17@gmail.com">fielvioleta17@gmail.com</a></p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+</main>
+</body>
+</html>
